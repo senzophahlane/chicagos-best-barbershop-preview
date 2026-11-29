@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chicago's Best Barbershop | Logan Square, Chicago</title>
+<meta name="description" content="Walk-ins welcome and appointments too. Chicago's Best Barbershop at 2318 N California Ave in Logan Square, Chicago.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0D0D0F; --ink2:#1A1A1E; --paper:#F3F2EE; --white:#FFFFFF;
+  --hot:#FF3B1F; --sky:#3FB0E8;
+  --dim-d:#B9B9C2; --dim-l:#4A4A53; --line-d:#2E2E35; --line-l:#D5D3CC;
+  --f-display:"Anton","Impact","Arial Narrow",sans-serif;
+  --f-body:"Archivo","Segoe UI",system-ui,sans-serif;
+  --f-tag:"Permanent Marker","Comic Sans MS",cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;height:auto;background:var(--ink);color:var(--white);font-family:var(--f-body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+img,video{max-width:100%;height:auto}
+svg{display:block;width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;margin:0;line-height:.95;letter-spacing:.01em}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+
+.btn{display:inline-block;font-family:var(--f-body);font-weight:800;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;text-align:center;padding:16px 26px;border:3px solid var(--hot);background:var(--hot);color:var(--ink);border-radius:2px;cursor:pointer;box-shadow:5px 5px 0 var(--white);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--white)}
+.btn.alt{background:transparent;color:var(--white);border-color:var(--white);box-shadow:5px 5px 0 var(--hot)}
+.btn.alt:hover{box-shadow:3px 3px 0 var(--hot)}
+.light .btn{box-shadow:5px 5px 0 var(--ink)}
+.light .btn:hover{box-shadow:3px 3px 0 var(--ink)}
+.light .btn.alt{color:var(--ink);border-color:var(--ink);box-shadow:5px 5px 0 var(--hot)}
+.btns{display:block}
+.btns .btn{margin:0 12px 14px 0}
+
+/* concept strip */
+.concept{background:#000;color:var(--dim-d);font-size:.78rem;text-align:center;padding:7px 16px}
+.concept b{color:var(--white)}
+
+/* ticker */
+.ticker{background:var(--hot);color:var(--ink);overflow:hidden;white-space:nowrap;border-bottom:3px solid var(--ink)}
+.ticker .track{display:inline-block;padding:9px 0;font-family:var(--f-display);font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;animation:tick 26s linear infinite}
+.ticker .track span{display:inline-block;padding:0 22px}
+.ticker .track span::after{content:"\2605";margin-left:44px;color:var(--ink)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* header */
+header.top{background:var(--ink);border-bottom:1px solid var(--line-d)}
+header.top .wrap{display:block;padding-top:16px;padding-bottom:16px;overflow:hidden}
+.logo{float:left;font-family:var(--f-display);text-transform:uppercase;text-decoration:none;line-height:.9;font-size:1.5rem;letter-spacing:.02em}
+.logo small{display:block;font-family:var(--f-body);font-weight:700;font-size:.62rem;letter-spacing:.3em;color:var(--hot);margin-top:4px}
+.hnav{float:right;padding-top:4px}
+.hnav a{display:inline-block;margin-left:22px;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--dim-d)}
+.hnav a:hover{color:var(--white)}
+.hnav a.cta{color:var(--ink);background:var(--hot);padding:9px 16px;border-radius:2px}
+.hnav a.cta:hover{color:var(--ink);background:#ff5a42}
+
+/* hero */
+.hero{position:relative;background:var(--ink);overflow:hidden}
+.hero::before{content:"";position:absolute;right:-60px;top:-40px;width:420px;height:420px;background-image:radial-gradient(var(--hot) 2.4px,transparent 2.6px);background-size:16px 16px;opacity:.35;-webkit-mask-image:radial-gradient(circle at 70% 30%,#000 0,transparent 70%);mask-image:radial-gradient(circle at 70% 30%,#000 0,transparent 70%)}
+.hero .wrap{position:relative;padding-top:56px;padding-bottom:72px}
+.eyebrow{font-weight:800;font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:var(--hot)}
+.hero h1{font-size:clamp(3.6rem,15vw,9.5rem);margin:16px 0 0;color:var(--white)}
+.hero h1 .best{position:relative;display:inline-block;color:var(--hot)}
+.hero h1 .scrawl{position:absolute;left:-2%;bottom:-10%;width:104%}
+.hero p.lede{max-width:34em;font-size:1.2rem;color:var(--dim-d);margin:30px 0 34px}
+.hero p.lede b{color:var(--white);font-weight:700}
+.sticker{position:absolute;right:20px;top:34px;transform:rotate(8deg);background:var(--sky);color:var(--ink);font-family:var(--f-tag);font-size:1.15rem;line-height:1.05;text-align:center;padding:14px 16px;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--white);width:132px}
+
+/* flag divider */
+.flag{background:var(--ink);padding:0 0 10px}
+.flag svg{max-width:1100px;margin:0 auto}
+
+/* light sections */
+.light{background:var(--paper);color:var(--ink)}
+section.block{padding-top:84px;padding-bottom:84px}
+.sh{max-width:700px;margin-bottom:38px}
+.sh h2{font-size:clamp(2.6rem,9vw,5rem);margin-top:12px}
+.sh p{margin:16px 0 0;color:var(--dim-l);font-size:1.08rem}
+.dark .sh p{color:var(--dim-d)}
+.dark{background:var(--ink);color:var(--white)}
+.tagline{font-family:var(--f-tag);color:var(--hot);font-size:1.1rem;display:inline-block;transform:rotate(-2deg)}
+
+/* two ways */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--white);border:3px solid var(--ink);padding:30px 28px 28px;box-shadow:8px 8px 0 var(--ink);min-width:0}
+.card .big{font-family:var(--f-display);font-size:clamp(2.2rem,6vw,3.2rem);text-transform:uppercase;line-height:.95}
+.card .big em{font-style:normal;color:var(--hot)}
+.card p{color:var(--dim-l);margin:12px 0 22px}
+.card.inv{background:var(--hot);}
+.card.inv p{color:var(--ink)}
+.card.inv .big em{color:var(--white)}
+
+/* barbers */
+.barbers{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.bar{border:2px solid var(--white);padding:30px 26px 26px;position:relative;min-width:0}
+.bar .num{font-family:var(--f-display);font-size:5.5rem;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--hot);position:absolute;right:18px;top:18px;opacity:.9}
+.bar h3{font-size:clamp(2.6rem,8vw,4rem);color:var(--white);margin-top:26px}
+.bar p{color:var(--dim-d);margin:12px 0 22px;max-width:28ch}
+.bar .btn{padding:13px 20px;font-size:.82rem}
+.also{margin-top:26px;color:var(--dim-d);font-size:1rem}
+
+/* vibe */
+.vibe{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:0;padding:0;list-style:none}
+.vibe li{background:var(--white);border:3px solid var(--ink);padding:22px 20px;min-width:0}
+.vibe .ic{display:block;width:44px;margin-bottom:14px;color:var(--hot)}
+.vibe h3{font-size:1.7rem;line-height:1}
+.vibe p{margin:8px 0 0;color:var(--dim-l);font-size:.96rem;line-height:1.4}
+.vibe li:nth-child(even){transform:rotate(1deg)}
+.vibe li:nth-child(odd){transform:rotate(-1deg)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:3px solid var(--white)}
+.visit>div{padding:clamp(26px,5vw,48px);min-width:0}
+.visit>div+div{background:var(--hot);color:var(--ink)}
+.visit h2{font-size:clamp(2.6rem,8vw,4.6rem);margin:12px 0 22px}
+.addr{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.05}
+.addr span{display:block;color:var(--dim-d)}
+.visit .btns{margin-top:26px}
+.visit .hrs{font-weight:700;font-size:1.05rem;margin:0 0 20px}
+.visit .hrs small{display:block;font-weight:500;font-size:.95rem;margin-top:6px}
+.phone{display:inline-block;font-family:var(--f-display);font-size:clamp(2.2rem,7vw,3.4rem);text-decoration:none;line-height:1;margin:2px 0 22px;border-bottom:4px solid var(--ink)}
+.visit .btn{background:var(--ink);color:var(--white);border-color:var(--ink);box-shadow:5px 5px 0 var(--white)}
+
+/* closer */
+.closer{background:var(--sky);color:var(--ink);text-align:center;padding:84px 0;border-top:3px solid var(--ink)}
+.closer h2{font-size:clamp(2.8rem,11vw,7rem)}
+.closer p{font-family:var(--f-tag);font-size:1.3rem;margin:16px 0 30px}
+.closer .btn{background:var(--ink);color:var(--white);border-color:var(--ink);box-shadow:5px 5px 0 var(--hot)}
+.closer .btn.alt{background:transparent;color:var(--ink);box-shadow:5px 5px 0 var(--white)}
+
+footer{background:#000;color:var(--dim-d);padding:36px 0 40px;font-size:.88rem;text-align:center}
+footer b{color:var(--white);font-weight:700}
+footer p{margin:6px 0}
+
+/* mobile bar */
+.mbar{display:none}
+
+@media (max-width:860px){
+  .two,.barbers,.visit{grid-template-columns:1fr}
+  .vibe{grid-template-columns:1fr 1fr}
+  .hnav a:not(.cta){display:none}
+}
+@media (max-width:720px){
+  body{padding-bottom:78px}
+  .hnav{display:none}
+  .logo{float:none;display:block;text-align:center}
+  header.top .wrap{padding-top:14px;padding-bottom:14px}
+  .hero .wrap{padding-top:96px;padding-bottom:60px}
+  .sticker{top:22px;right:16px;font-size:1rem;width:116px}
+  section.block{padding-top:60px;padding-bottom:60px}
+  .closer{padding:60px 0}
+  .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);border-top:3px solid var(--hot);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));font-size:0;white-space:nowrap}
+  .mbar a{display:inline-block;width:calc(50% - 5px);margin:0 5px 0 0;font-size:.85rem;padding:14px 6px;box-shadow:none}
+  .mbar a+a{margin:0 0 0 5px}
+  .mbar a:hover{transform:none;box-shadow:none}
+}
+@media (max-width:420px){
+  .vibe{grid-template-columns:1fr}
+  .vibe li:nth-child(n){transform:none}
+  .btns .btn{display:block;margin-right:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker .track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept preview by <b>Senzo Phahlane</b> for Chicago's Best Barbershop. Not the shop's official website.</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Walk-ins welcome</span><span>Appointments too</span><span>Logan Square</span><span>Good music</span><span>Walk-ins welcome</span><span>Appointments too</span><span>Logan Square</span><span>Good music</span>
+    <span>Walk-ins welcome</span><span>Appointments too</span><span>Logan Square</span><span>Good music</span><span>Walk-ins welcome</span><span>Appointments too</span><span>Logan Square</span><span>Good music</span>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Chicago's Best<small>BARBERSHOP · LOGAN SQUARE</small></a>
+    <nav class="hnav" aria-label="Main">
+      <a href="#how">Walk in</a>
+      <a href="#barbers">Barbers</a>
+      <a href="#shop">The shop</a>
+      <a href="#visit">Visit</a>
+      <a class="cta" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="sticker" aria-hidden="true">Walk-ins<br>welcome!</div>
+    <div class="wrap">
+      <div class="eyebrow">Logan Square · Chicago, IL</div>
+      <h1>Chicago's <span class="best">Best
+        <svg class="scrawl" viewBox="0 0 300 30" aria-hidden="true" focusable="false"><path d="M6 20 C 60 6, 120 26, 180 12 S 270 8, 294 18" fill="none" stroke="#3FB0E8" stroke-width="7" stroke-linecap="round"/><path d="M20 27 C 90 18, 160 28, 240 22" fill="none" stroke="#3FB0E8" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>
+      </span> Barbershop.</h1>
+      <p class="lede">Walk in when you're ready or book ahead. <b>Sharp cuts, good music and a shop with real Logan Square character.</b></p>
+      <div class="btns">
+        <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+        <a class="btn alt" href="tel:+17732271314">Call (773) 227-1314</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="flag" aria-hidden="true">
+    <svg viewBox="0 0 600 40" focusable="false">
+      <rect x="0" y="2" width="600" height="6" fill="#3FB0E8"/>
+      <rect x="0" y="32" width="600" height="6" fill="#3FB0E8"/>
+      <g fill="#FF3B1F">
+        <polygon points="120.0,7.0 123.2,14.4 131.3,13.5 126.5,20.0 131.3,26.5 123.2,25.6 120.0,33.0 116.8,25.6 108.7,26.5 113.5,20.0 108.7,13.5 116.8,14.4"/>
+        <polygon points="240.0,7.0 243.2,14.4 251.3,13.5 246.5,20.0 251.3,26.5 243.2,25.6 240.0,33.0 236.8,25.6 228.7,26.5 233.5,20.0 228.7,13.5 236.8,14.4"/>
+        <polygon points="360.0,7.0 363.2,14.4 371.3,13.5 366.5,20.0 371.3,26.5 363.2,25.6 360.0,33.0 356.8,25.6 348.7,26.5 353.5,20.0 348.7,13.5 356.8,14.4"/>
+        <polygon points="480.0,7.0 483.2,14.4 491.3,13.5 486.5,20.0 491.3,26.5 483.2,25.6 480.0,33.0 476.8,25.6 468.7,26.5 473.5,20.0 468.7,13.5 476.8,14.4"/>
+      </g>
+    </svg>
+  </div>
+
+  <section class="block light" id="how">
+    <div class="wrap">
+      <div class="sh">
+        <span class="tagline">no appointment? no problem.</span>
+        <h2>Walk in or book ahead.</h2>
+        <p>Both work here. Stop by when you have a gap in your day, or lock in your time so you walk straight to the chair.</p>
+      </div>
+      <div class="two">
+        <div class="card">
+          <div class="big">Just <em>walk in.</em></div>
+          <p>Walk-ins are welcome. Come by 2318 N California Ave and we'll get you in a chair. Call ahead if you want to check how busy it is.</p>
+          <a class="btn alt" href="tel:+17732271314">Call (773) 227-1314</a>
+        </div>
+        <div class="card inv">
+          <div class="big">Book <em>your time.</em></div>
+          <p>Pick your slot on Booksy and skip the wait. Booking takes under a minute on your phone.</p>
+          <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block dark" id="barbers">
+    <div class="wrap">
+      <div class="sh">
+        <span class="tagline">ask for them by name</span>
+        <h2>The barbers.</h2>
+        <p>Skilled hands, and regulars who keep coming back. Two names come up again and again.</p>
+      </div>
+      <div class="barbers">
+        <div class="bar">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>Ace</h3>
+          <p>Known for clean fades and sharp lineups.Regulars ask for him by name.</p>
+          <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book with Ace</a>
+        </div>
+        <div class="bar">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>Deivid</h3>
+          <p>Precision cuts and beard work.One of the most requested chairs in the shop.</p>
+          <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book with Deivid</a>
+        </div>
+      </div>
+      <p class="also">The whole team is skilled. Not sure who to pick? Walk in or call and we'll sort you out.</p>
+    </div>
+  </section>
+
+  <section class="block light" id="shop">
+    <div class="wrap">
+      <div class="sh">
+        <span class="tagline">more than a haircut</span>
+        <h2>The shop.</h2>
+        <p>Graffiti-inspired walls, good music and the game on. It's a Logan Square hangout as much as a barbershop.</p>
+      </div>
+      <ul class="vibe">
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 38 L26 10 L34 16 L16 42 Z"/><path d="M26 10 L30 4 L40 12 L34 16"/><path d="M6 44 h12"/></svg></span>
+          <h3>Graffiti-inspired</h3><p>Bold walls with real street character.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 36 V12 L38 8 V32"/><circle cx="12" cy="36" r="6"/><circle cx="32" cy="32" r="6"/></svg></span>
+          <h3>Good music</h3><p>The soundtrack is always on.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="8" width="40" height="27" rx="3"/><path d="M16 43 h16 M24 35 v8"/></svg></span>
+          <h3>Multiple TVs</h3><p>Catch the game while you wait.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="12" width="40" height="24" rx="3"/><circle cx="24" cy="24" r="6"/><path d="M10 18 v.1 M38 30 v.1"/></svg></span>
+          <h3>In-store ATM</h3><p>Need cash? There's an ATM inside.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block dark" id="visit">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <div class="eyebrow">Visit us</div>
+          <h2>Find us in Logan Square.</h2>
+          <div class="addr">2318 N California Ave<span>Chicago, IL 60647</span></div>
+          <div class="btns">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=2318+N+California+Ave+Chicago+IL+60647" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow" style="color:var(--ink)">Call the shop</div>
+          <a class="phone" href="tel:+17732271314">(773) 227-1314</a>
+          <p class="hrs">Walk-ins welcome, appointments too.<small>Check Booksy for open times, or call to ask.</small></p>
+          <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer">
+    <div class="wrap">
+      <h2>Your chair's open.</h2>
+      <p>Walk in. Book up. Leave sharp.</p>
+      <div class="btns">
+        <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+        <a class="btn alt" href="tel:+17732271314">Call now</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Chicago's Best Barbershop</b> · 2318 N California Ave, Chicago, IL 60647 · (773) 227-1314</p>
+    <p>Concept preview by Senzo Phahlane. Details will be confirmed with the shop.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn alt" href="tel:+17732271314">Call</a>
+  <a class="btn" href="https://booksy.com/en-us/196947_chicago-s-best-barbershop_barber-shop_18229_chicago" target="_blank" rel="noopener noreferrer">Book now</a>
+</div>
+
+</body>
+</html>
